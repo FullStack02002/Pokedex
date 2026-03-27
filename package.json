@@ -1,5 +1,5 @@
 {
-  "name": "first_app",
+  "name": "pokedex",
   "main": "expo-router/entry",
   "version": "1.0.0",
   "scripts": {
